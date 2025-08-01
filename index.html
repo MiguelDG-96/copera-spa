@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="shortcut icon"
+      href="./favicon/logo-copera.ico"
+      type="image/x-icon"
+    />
+    <!-- <base href="./img/"> -->
+    <title>Copera</title>
+  </head>
+  <body>
+    <!-- Header principal con logo, navegación y botón -->
+
+    <header class="header">
+      <div class="header-container">
+        <!-- Contenedor del logo -->
+        <div class="header__logo">
+          <img src="./img/copera-logo.png" alt="Copera Logo" />
+        </div>
+
+        <!-- Contenedor del menú de navegación alineado a la derecha -->
+        <div class="header__right">
+          <nav class="header__nav">
+            <ul class="nav__list">
+              <li><a href="#">Inicio</a></li>
+              <li class="nav__dropdown">
+                <a href="#" id="solucionesToggle">
+                  Soluciones <span class="arrow">▾</span>
+                </a>
+
+                <!-- Submenú desplegable con 3 columnas -->
+                <div class="dropdown__menu" id="solucionesDropdown">
+                  <!-- Columna 1: Card -->
+                  <div class="dropdown__column card-column">
+                    <div class="card">
+                      <img src="img/banner.jpg" alt="Cecovasa" />
+                      <p>
+                        Todos los módulos de Copera a un Precio especial para
+                        ti.
+                      </p>
+                      <button>Contactar ahora</button>
+                    </div>
+                  </div>
+
+                  <!-- Contenedor de las dos columnas con módulos -->
+                  <div class="dropdown__column modules-column">
+                    <h4>Módulos destacados</h4>
+                    <div class="modules-columns">
+                      <!-- Columna 2 -->
+                      <ul>
+                        <li><a href="#">Gestión productiva</a></li>
+                        <li><a href="#">Gestión Almacén</a></li>
+                        <li><a href="#">Cosecha</a></li>
+                        <li><a href="#">Gestión de ventas</a></li>
+                        <li><a href="#">Gestión préstamos</a></li>
+                        <li><a href="#">Gestión caja y bancos</a></li>
+                        <li><a href="#">Gestión trazabilidad</a></li>
+                        <li><a href="#">Gestión evaluaciones</a></li>
+                      </ul>
+
+                      <!-- Columna 3 -->
+                      <ul>
+                        <li><a href="#">Cosecha</a></li>
+                        <li><a href="#">Patrimonio y RR.HH</a></li>
+                        <li><a href="#">Facturación electrónica</a></li>
+                        <li><a href="#">Logístico</a></li>
+                        <li><a href="#">Liquidación de compras</a></li>
+                        <li><a href="#">Gestión Gerencial</a></li>
+                        <li><a href="#">Laboratorio de catación</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li><a href="#">Beneficios</a></li>
+              <li><a href="#">Sobre nosotros</a></li>
+              <li><a href="#">Contacto</a></li>
+              <li><a href="#">Iniciar sesion</a></li>
+            </ul>
+          </nav>
+          <!-- Botón Suscribirse -->
+          <div class="header__cta">
+            <button class="btn-suscribirse">Suscribirse</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
